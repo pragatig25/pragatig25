@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://pragati-gupta.com"><img src="https://img.shields.io/badge/Portfolio-pragati--gupta.com-2D6A4F?style=for-the-badge&logo=safari&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/pragatig25/"><img src="https://img.shields.io/badge/LinkedIn-pragatig25-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/guptapragati1990/"><img src="https://img.shields.io/badge/LinkedIn-pragatig25-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:guptapragati1990@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/pragatig25"><img src="https://komarev.com/ghpvc/?username=pragatig25&label=Profile%20views&color=2D6A4F&style=for-the-badge" /></a>
 </p>
